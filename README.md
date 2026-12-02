@@ -18,9 +18,16 @@ scoop install bobh-scoop-bucket/<manifest>
 | --- | --- |
 | [`astra-gate`](bucket/astra-gate.json) | Local AI gateway that relays requests between AI clients and providers, with protocol conversion, usage billing and privacy guardrails. |
 | [`bun-canary`](bucket/bun-canary.json) | Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one. |
+| [`folia`](bucket/folia.json) | A native, source-faithful Markdown reader and editor for Windows, with LaTeX, Mermaid diagrams and AI chat. |
 | [`google-chrome-for-testing`](bucket/google-chrome-for-testing.json) | Google Chrome for Testing, a new Chrome flavor that specifically targets web app testing and automation use cases. |
+| [`leafmark`](bucket/leafmark.json) | A lightweight native WYSIWYG Markdown editor with workspaces, source mode and HTML/PDF export. |
 | [`markion`](bucket/markion.json) | A fast, native Markdown editor built with Rust and GPUI, with visual editing, local files and multi-format export. |
+| [`moeka`](bucket/moeka.json) | A native, local-first Markdown editor built with Rust and GPUI, with tabs, session restore and PDF/PNG export. |
+| [`muo`](bucket/muo.json) | A native Markdown reader that sizes type to your screen and viewing distance and holds lines at 72 characters. |
+| [`nomo-mygo`](bucket/nomo-mygo.json) | Nomo Scholar, a local-first Markdown, LaTeX and Typst editor rewritten in Go with MyGo. |
 | [`supermd`](bucket/supermd.json) | A native, GPU-rendered Markdown editor with hybrid WYSIWYG editing, wiki links, graph view and WebAssembly plugins. |
+| [`tachyon`](bucket/tachyon.json) | A fast native Markdown editor with inline WYSIWYG, plain-text mode and sticky notes. |
+| [`velotype`](bucket/velotype.json) | A high-performance native Markdown editor built with Rust and GPUI. |
 
 ## Uninstall
 
