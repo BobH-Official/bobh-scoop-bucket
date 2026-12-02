@@ -19,6 +19,7 @@ scoop install bobh-scoop-bucket/<manifest>
 | [`astra-gate`](bucket/astra-gate.json) | Local AI gateway that relays requests between AI clients and providers, with protocol conversion, usage billing and privacy guardrails. |
 | [`bun-canary`](bucket/bun-canary.json) | Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one. |
 | [`google-chrome-for-testing`](bucket/google-chrome-for-testing.json) | Google Chrome for Testing, a new Chrome flavor that specifically targets web app testing and automation use cases. |
+| [`markion`](bucket/markion.json) | A fast, native Markdown editor built with Rust and GPUI, with visual editing, local files and multi-format export. |
 
 ## Uninstall
 
