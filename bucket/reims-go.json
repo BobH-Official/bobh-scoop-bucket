@@ -1,0 +1,43 @@
+{
+    "version": "0.2.16",
+    "description": "Portable Windows app for creating and running GPU-accelerated macOS virtual machines through Reims vGPU.",
+    "homepage": "https://reims.dev/",
+    "license": "Apache-2.0",
+    "notes": [
+        "Reims-Go keeps VMs, runtimes and settings in a data folder chosen on first launch (default: D:\\Data\\reims-go when drive D: exists, otherwise %USERPROFILE%\\reims-go-data).",
+        "The chosen folder and Npcap bridge guard files are kept in %APPDATA%\\reims-go. Scoop does not manage or remove either location; quit from the tray and delete the data folder to remove it.",
+        "Requires 64-bit Windows 10/11 with virtualization (WHPX) enabled, a Vulkan-capable GPU, 16 GB RAM and 150 GB free space outside the system drive.",
+        "System changes are user-initiated and need administrator approval: enabling WHPX uses DISM and bcdedit (restart required), bridged networking installs Npcap, and the optional QEMU ASLR setting writes HKLM Image File Execution Options keys.",
+        "The executable is unsigned; Windows SmartScreen may warn on first launch.",
+        "CLI subcommands work through the Scoop shim; in PowerShell, append '| Out-Host' so the terminal waits for the command to finish.",
+        "The app has a built-in updater that replaces the Scoop-managed executable. Use 'scoop update reims-go' instead."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.16/reims-go-v0.2.16-windows-amd64.zip",
+            "hash": "060d2e364171b1d0762c0da54169e14530fa3b890107bc8994e97cf7e7dcf350"
+        }
+    },
+    "pre_install": [
+        "$exe = Get-ChildItem \"$dir\\reims-go-*-windows-amd64.exe\" -ErrorAction SilentlyContinue | Select-Object -First 1",
+        "if (-not $exe) { throw 'Reims-Go executable not found in the archive' }",
+        "Rename-Item $exe.FullName -NewName 'reims-go.exe'"
+    ],
+    "shortcuts": [
+        [
+            "reims-go.exe",
+            "Reims-Go"
+        ]
+    ],
+    "bin": "reims-go.exe",
+    "checkver": {
+        "github": "https://github.com/Nwflower/Reims-Go"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Nwflower/Reims-Go/releases/download/v$version/reims-go-v$version-windows-amd64.zip"
+            }
+        }
+    }
+}

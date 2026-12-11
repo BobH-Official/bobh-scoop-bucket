@@ -25,6 +25,9 @@ scoop install bobh-scoop-bucket/<manifest>
 | [`moeka`](bucket/moeka.json) | A native, local-first Markdown editor built with Rust and GPUI, with tabs, session restore and PDF/PNG export. |
 | [`muo`](bucket/muo.json) | A native Markdown reader that sizes type to your screen and viewing distance and holds lines at 72 characters. |
 | [`nomo-mygo`](bucket/nomo-mygo.json) | Nomo Scholar, a local-first Markdown, LaTeX and Typst editor rewritten in Go with MyGo. |
+| [`reims-go`](bucket/reims-go.json) | Portable Windows app for creating and running GPU-accelerated macOS virtual machines through Reims vGPU. |
+| [`reims-go-arm`](bucket/reims-go-arm.json) | ARM64 preview build of Reims-Go for running ARM macOS guests on Windows x64. |
+| [`reims-go-beta`](bucket/reims-go-beta.json) | Alpha prerelease channel of Reims-Go, a portable Windows app for GPU-accelerated macOS virtual machines. |
 | [`supermd`](bucket/supermd.json) | A native, GPU-rendered Markdown editor with hybrid WYSIWYG editing, wiki links, graph view and WebAssembly plugins. |
 | [`tachyon`](bucket/tachyon.json) | A fast native Markdown editor with inline WYSIWYG, plain-text mode and sticky notes. |
 | [`velotype`](bucket/velotype.json) | A high-performance native Markdown editor built with Rust and GPUI. |
