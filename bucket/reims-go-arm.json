@@ -5,12 +5,15 @@
     "license": "Apache-2.0",
     "notes": [
         "ARM64 preview: runs ARM macOS guests on Windows x64. This is not a native Windows ARM64 build.",
-        "This package installs the preview client only. Download the matching ARM64 runtime archive from the same release page and import it via the Runtime page or 'reims-go runtime install <file>'.",
-        "Requires 64-bit Windows 10/11 with WHPX enabled and a Vulkan-capable GPU; allow at least 86 GiB free in the data folder and 12-16 GiB RAM for the VM.",
-        "Reims-Go keeps VMs, runtimes and settings in a data folder chosen on first launch (default: D:\\Data\\reims-go when drive D: exists, otherwise %USERPROFILE%\\reims-go-data). The chosen folder and Npcap bridge guard files are kept in %APPDATA%\\reims-go. Scoop does not manage or remove either location; quit from the tray and delete the data folder to remove it.",
+        "This package installs the preview client only. Download the matching ARM64 runtime archive from the same release page and import it via the Runtime page or 'reims-go-arm runtime install <file>'.",
+        "This package stores its data in $dir\\data, persisted by Scoop as persist\\reims-go-arm\\data. It uses a separate data folder from the stable and beta packages and can be installed alongside them.",
+        "The shortcut and shim pass --data-root=$dir\\data, so a data folder chosen inside the app is not used on the next launch. Launch the EXE without that argument to use the normal first-launch data folder (default: D:\\Data\\reims-go when drive D: exists, otherwise %USERPROFILE%\\reims-go-data).",
+        "The app also uses %APPDATA%\\reims-go for the first-launch data-folder pointer and Npcap bridge guard files. Scoop does not manage or remove that directory; to delete user data, quit from the tray and remove persist\\reims-go-arm\\data (or run 'scoop uninstall reims-go-arm --purge').",
+        "Reims-Go allows only one running desktop instance; quit any other Reims-Go build before launching this one.",
+        "Requires 64-bit Windows 10/11 with WHPX enabled and a Vulkan-capable GPU; allow at least 86 GiB free on the drive that hosts the Scoop root and 12-16 GiB RAM for the VM.",
         "System changes are user-initiated and need administrator approval: enabling WHPX uses DISM and bcdedit (restart required), bridged networking installs Npcap, and the optional QEMU ASLR setting writes HKLM Image File Execution Options keys.",
         "The executable is unsigned; Windows SmartScreen may warn on first launch.",
-        "CLI subcommands work through the Scoop shim; in PowerShell, append '| Out-Host' so the terminal waits for the command to finish.",
+        "CLI subcommands are available as 'reims-go-arm'; in PowerShell, append '| Out-Host' so the terminal waits for the command to finish.",
         "The ARM preview client does not offer in-app updates. Use 'scoop update reims-go-arm'."
     ],
     "architecture": {
@@ -27,10 +30,18 @@
     "shortcuts": [
         [
             "reims-go.exe",
-            "Reims-Go (ARM Preview)"
+            "Reims-Go (ARM Preview)",
+            "--data-root=\"$dir\\data\""
         ]
     ],
-    "bin": "reims-go.exe",
+    "bin": [
+        [
+            "reims-go.exe",
+            "reims-go-arm",
+            "--data-root=\"$dir\\data\""
+        ]
+    ],
+    "persist": "data",
     "checkver": {
         "url": "https://api.github.com/repos/Nwflower/Reims-Go/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == true && @.tag_name =~ /^arm-preview-v/)]",
