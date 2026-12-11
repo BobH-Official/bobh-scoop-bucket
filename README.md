@@ -28,6 +28,7 @@ scoop install bobh-scoop-bucket/<manifest>
 | [`reims-go`](bucket/reims-go.json) | Portable Windows app for creating and running GPU-accelerated macOS virtual machines through Reims vGPU. |
 | [`reims-go-arm`](bucket/reims-go-arm.json) | ARM64 preview build of Reims-Go for running ARM macOS guests on Windows x64. |
 | [`reims-go-beta`](bucket/reims-go-beta.json) | Alpha prerelease channel of Reims-Go, a portable Windows app for GPU-accelerated macOS virtual machines. |
+| [`reims-manager`](bucket/reims-manager.json) | Native Windows 11 Fluent manager for creating, configuring and running macOS virtual machines on a Reims-enabled QEMU engine. |
 | [`supermd`](bucket/supermd.json) | A native, GPU-rendered Markdown editor with hybrid WYSIWYG editing, wiki links, graph view and WebAssembly plugins. |
 | [`tachyon`](bucket/tachyon.json) | A fast native Markdown editor with inline WYSIWYG, plain-text mode and sticky notes. |
 | [`velotype`](bucket/velotype.json) | A high-performance native Markdown editor built with Rust and GPUI. |
