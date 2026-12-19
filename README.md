@@ -22,6 +22,7 @@ scoop install bobh-scoop-bucket/<manifest>
 | [`google-chrome-for-testing`](bucket/google-chrome-for-testing.json) | Google Chrome for Testing, a new Chrome flavor that specifically targets web app testing and automation use cases. |
 | [`leafmark`](bucket/leafmark.json) | A lightweight native WYSIWYG Markdown editor with workspaces, source mode and HTML/PDF export. |
 | [`markion`](bucket/markion.json) | A fast, native Markdown editor built with Rust and GPUI, with visual editing, local files and multi-format export. |
+| [`mangodisk`](bucket/mangodisk.json) | Safety-first disk cleaner and storage analyzer with privacy, uninstall and system-monitoring tools. |
 | [`moeka`](bucket/moeka.json) | A native, local-first Markdown editor built with Rust and GPUI, with tabs, session restore and PDF/PNG export. |
 | [`muo`](bucket/muo.json) | A native Markdown reader that sizes type to your screen and viewing distance and holds lines at 72 characters. |
 | [`nomo-mygo`](bucket/nomo-mygo.json) | Nomo Scholar, a local-first Markdown, LaTeX and Typst editor rewritten in Go with MyGo. |
