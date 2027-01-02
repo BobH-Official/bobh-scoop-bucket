@@ -1,5 +1,5 @@
 {
-    "version": "0.3.2-alpha.3",
+    "version": "0.3.2-alpha.5",
     "description": "Alpha prerelease channel of Reims-Go, a portable Windows app for GPU-accelerated macOS virtual machines.",
     "homepage": "https://reims.dev/",
     "license": "Apache-2.0",
@@ -17,8 +17,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.3.2-alpha.3/reims-go-v0.3.2-alpha.3-windows-amd64.zip",
-            "hash": "34e282e5f27646a7930c5f1c68c0e3191bfad16dc8bef765319395d31da4ddb4"
+            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.3.2-alpha.5/reims-go-v0.3.2-alpha.5-windows-amd64.zip",
+            "hash": "2fc054479d0faf05a2db360734b7eefda5e22b1e898c80265b0ef9f458991891"
         }
     },
     "pre_install": [
